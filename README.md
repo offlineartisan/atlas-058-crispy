@@ -1,10 +1,16 @@
 # atlas-058-crispy
 
-Audio saturation plugin
+**Warm edges** · Warm a signal with odd and even harmonics.
+
+![Atlas 058 Warm edges CLAP editor with Density, Sparkle, Round and Blend controls](docs/screenshot.png)
+
+[More in Saturation and distortion](https://github.com/offlineartisan/gedk-atlas#saturation-and-distortion) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [spensbot/crispy](https://github.com/spensbot/crispy) (MIT) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Audio saturation plugin
 
 ## Download (Linux & macOS CLAP)
 
